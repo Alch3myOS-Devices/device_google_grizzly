@@ -53,3 +53,7 @@ include device/google/grizzly/vendor_props.mk
 # ALCH3MY_SENSORS_FIX
 PRODUCT_COPY_FILES += \
     device/google/grizzly/init.alch3my_sensors_fix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.alch3my_sensors_fix.rc
+
+# IMS & TeleService Overlays
+PRODUCT_PACKAGES += \
+    TeleServiceOverlayGrizzly
